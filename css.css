@@ -1,0 +1,144 @@
+body {
+  background-color: #2d3040;
+}
+
+.grid-container {
+  display: grid;
+  grid-template-columns: 1fr 2fr 1fr;
+  grid-template-rows: auto 2fr auto;
+  min-height: 100vh;
+  grid-gap: 10px;
+
+  grid-template-areas:
+    "header header header"
+    "left   main   right"
+    "footer footer footer";
+}
+
+.blurred {
+  filter: blur(8px);
+}
+
+
+.header {
+  grid-area: header;
+  padding: 5px;
+  background-color: #439093;
+
+  display: flex;
+  justify-content: space-between;
+}
+
+.header #header-left,
+.header #header-right {
+  display: flex;
+  flex-direction: column;
+}
+
+.header #header-right {
+  align-items: flex-end;
+  text-align: right;
+}
+
+
+.menu {
+  grid-area: main;
+  background-color: #494850;
+  text-align: center;
+}
+
+.create {
+  grid-area: main;
+  background-color: #494850;
+  text-align: center;
+}
+
+.home {
+  grid-area: main;
+  background-color: #494850;
+  text-align: center;
+}
+
+
+.create,
+.home {
+  display: none;
+}
+
+
+.login {
+  background-color: #45538a;
+  border: 2px solid black;
+  border-radius: 8px;
+  padding: 40px;
+  width: 300px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.list {
+  background-color: #a6d0e9;
+  display: inline-block;
+  text-align: left;
+
+  border: 2px solid black;
+  border-radius: 8px;
+  padding: 40px;
+  width: fit-content;
+  margin: 10px 0;
+}
+
+
+.container {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+  align-items: center;
+}
+
+.container2 {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+  align-items: center;
+  padding: 30px;
+}
+
+#code, #pass_info, #user_info, #settings {
+  border: 2px solid black;
+  border-radius: 8px;
+  padding: 10px;
+  margin: 20px;
+  text-align: left;
+}
+
+#code {
+  width: 250px;
+  text-align: center;
+}
+
+#pass_info {
+  width: 325px;
+}
+
+#qrcode {
+  transition: filter 0.2s ease;
+  cursor: pointer;
+}
+
+
+label {
+  display: block;
+  margin: 20px;
+}
+
+footer {
+  grid-area: footer;
+  padding: 10px;
+  background-color: #439093;
+  text-align: center;
+}
+
+.light-mode {
+  background-color: rgb(225,225,225);
+}

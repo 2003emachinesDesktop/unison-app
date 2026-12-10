@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+  <head>
+    <meta charset="utf-8"/>
+    <link rel="stylesheet" href="css.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unison App</title>
+  </head>
+
+  <body>
+    <div class="grid-container">
+
+      <header class="header">
+        <div id="header-left">
+          <h1>https://UnisonApp.ca</h1>
+          <span>Demo CPRO 1102B ~ 11/27/26</span>
+          <span>Noah Joncas</span>
+        </div>
+
+        <div id="header-right">
+          <h3 id="user">Welcome New User:</h3>
+          <p id="time"></p>
+          <p id="temperature">temperature:</p>
+        </div>
+      </header>
+
+      <section class="menu">
+        <div class="main">
+          <h3>Welcome to Unison Transit App</h3>
+
+          <p>please click or tap login if you have an existing account.</p><br>
+          <p>please click or tap create account if you dont have an existing account.</p><br>
+
+          <div class="login">
+            <h3>Log In:</h3>
+            <label for="username">Username:</label>
+            <input type="text" id="username" name="username">
+
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password">
+
+            <p id="login_message"></p>
+
+            <input type="button" id="login" value="login">
+
+            <h3>Or Create A New Account:</h3>
+            <input type="button" id="new_login" value="create an account">
+          </div>
+        </div>
+      </section>
+
+      <section class="create">
+        <div class="main">
+          <h3>Create a new account.</h3>
+
+          <p>Here you will create a new account.</p>
+
+          <p>required information:</p>
+
+          <ul class="list">
+            <li>Username</li>
+            <li>Email Address</li>
+            <li>Password</li>
+            <li>Year of Birth</li>
+          </ul>
+
+          <div class="login">
+            <label for="new_username">Username:</label>
+            <input type="text" id="new_username" name="username">
+
+            <label for="new_email">Email:</label>
+            <input type="text" id="new_email" name="email">
+
+            <label for="new_password">Password:</label>
+            <input type="text" id="new_password" name="password">
+
+            <label for="new_YoB">Year of Birth (YYYY):</label>
+            <input type="text" id="new_YoB" name="YoB">
+
+            <p id="create_message"></p>
+
+            <input type="button" id="create_new" value="submit">
+          </div>
+        </div>
+      </section>
+
+      <section class="home">
+        <div class="main">
+
+          <div class="container">
+            <div id="code">
+              <h3>Your Pass QR code:</h3>
+              <p>Click to show</p>
+              <!--<img src="" width="200" height="200">-->
+              <div id="qrcode" class="blurred"></div>
+              <!--<div id="qrcode"></div>-->
+            </div>
+
+            <div id="pass_info">
+              <h3>Pass Info:</h3>
+              <ul>
+                <li id="account_pass_type">Pass Type: </li>
+                <li id="account_pass_price">Pass Price: </li>
+                <li id="account_pass_expiry">Pass Expiry: </li>
+              </ul>
+
+              <!--<input type="button" id="renew" value="renew pass">-->
+            </div>
+          </div>
+
+          <div id="user_info">
+            <h3>User Info:</h3>
+            <ul>
+              <li id="account_username">Name: </li>
+              <li id="account_email">Email: </li>
+              <li id="account_password">Password: </li>
+              <li id="account_YoB">Year of Birth: </li>
+            </ul>
+          </div>
+
+          <div id="settings">
+            <h3>Setting:</h3>
+            <div class="container2">
+              <input type="button" id="generate_new" value="New QR Code">
+              <input type="button" id="toggle" value="Toggle Theme">
+              <input type="button" id="close" value="Close Account">
+              <input type="button" id="logout" value="Log Out">
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <footer>
+        <p>Demo version, not indicative of final product functionality or quality.</p>
+        <p>&copy; Noah Joncas ~ 2026 ~ CPRO 1102B</p>
+      </footer>
+
+    </div>
+
+    <script src="https://code.jquery.com/jquery-4.1.0.js" integrity="sha256-P4IlcYIfOn3YB0zga4ZJhrt/OdwjOrKSQsdxQykVcM4=" crossorigin="anonymous"></script>
+    <script src="qrcode.min.js"></script>
+    <script src="javascript.js"></script>
+  </body>
+</html>
